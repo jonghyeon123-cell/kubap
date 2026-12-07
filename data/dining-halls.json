@@ -1,7 +1,7 @@
 {
   "source": "고려대학교 안암캠퍼스 공식 식당안내 (www.korea.ac.kr)",
-  "fetchedAt": "2026-11-30T03:17:47.473Z",
-  "weekOf": "2026.11.30. ~ 2026.12.06",
+  "fetchedAt": "2026-12-07T03:15:14.486Z",
+  "weekOf": "2026.12.07. ~ 2026.12.13",
   "campuses": [
     {
       "key": "anam",
@@ -79,11 +79,10 @@
             "meal": "breakfast",
             "category": "천원의아침",
             "items": [
-              "소고기무국",
+              "소고기장터국밥",
               "흑미밥",
-              "해물완자볶음",
-              "배추김치",
-              "후식과일(감귤)"
+              "치킨너겟&머스타드",
+              "깍두기"
             ],
             "price": null
           },
@@ -91,84 +90,8 @@
             "meal": "breakfast",
             "category": "천원의아침(테이크아웃)",
             "items": [
-              "참치마요삼각김밥",
-              "플레인요플레",
-              "구운계란",
-              "하루견과"
-            ],
-            "price": null
-          }
-        ],
-        "tue": [
-          {
-            "meal": "breakfast",
-            "category": "천원의아침",
-            "items": [
-              "우렁강된장비빔밥",
-              "보리밥",
-              "계란후라이",
-              "근대된장국",
-              "배추김치",
-              "요구르트"
-            ],
-            "price": null
-          },
-          {
-            "meal": "breakfast",
-            "category": "천원의아침(테이크아웃)",
-            "items": [
-              "치즈불닭밥버거",
-              "애사비소다(레몬)",
-              "바나나",
-              "구운계란"
-            ],
-            "price": null
-          },
-          {
-            "meal": "lunch",
-            "category": "중식(한식반상)",
-            "items": [
-              "돈육고추장찌개",
-              "흑미밥",
-              "감자채전",
-              "시금치나물무침",
-              "배추김치",
-              "그린샐러드&드레싱"
-            ],
-            "price": null
-          },
-          {
-            "meal": "lunch",
-            "category": "중식(일품반상)",
-            "items": [
-              "마파소고기가지덮밥",
-              "흑미밥",
-              "고구마고로케",
-              "팽이장국",
-              "배추김치",
-              "그린샐러드&드레싱"
-            ],
-            "price": null
-          }
-        ],
-        "wed": [
-          {
-            "meal": "breakfast",
-            "category": "천원의아침",
-            "items": [
-              "영양닭죽",
-              "콩나물국",
-              "메추리알꽈리고추조림",
-              "배추김치"
-            ],
-            "price": null
-          },
-          {
-            "meal": "breakfast",
-            "category": "천원의아침(테이크아웃)",
-            "items": [
-              "새송이소불고기밥버거",
-              "고칼슘우유",
+              "고추장불고기삼각김밥",
+              "오렌지주스",
               "고구마말랭이",
               "구운계란"
             ],
@@ -178,12 +101,11 @@
             "meal": "lunch",
             "category": "중식(한식반상)",
             "items": [
-              "삼겹살고추장볶음&상추쌈",
+              "시래기찜닭&납작당면",
               "흑미밥",
-              "청포묵채무침",
-              "미역국",
-              "배추김치",
-              "그린샐러드&드레싱"
+              "새송이통들깨볶음",
+              "근대된장국",
+              "배추김치"
             ],
             "price": null
           },
@@ -191,26 +113,24 @@
             "meal": "lunch",
             "category": "중식(일품반상)",
             "items": [
-              "지코바치밥",
+              "부타동덮밥",
               "흑미밥",
-              "새우볼꼬치&머스타드",
-              "미역국",
-              "단무지",
-              "그린샐러드&드레싱"
+              "브로콜리참깨무침",
+              "근대된장국",
+              "배추김치"
             ],
             "price": null
           }
         ],
-        "thu": [
+        "tue": [
           {
             "meal": "breakfast",
             "category": "천원의아침",
             "items": [
-              "해물순두부찌개",
+              "옹심이김치만두국",
               "흑미밥",
-              "일회용김",
-              "양배추초무침",
-              "배추김치"
+              "지리멸치견과류볶음",
+              "깍두기"
             ],
             "price": null
           },
@@ -218,8 +138,8 @@
             "meal": "breakfast",
             "category": "천원의아침(테이크아웃)",
             "items": [
-              "김치참치밥버거",
-              "오트우유",
+              "참치마요밥버거",
+              "딸기요플레",
               "바나나",
               "구운계란"
             ],
@@ -229,12 +149,11 @@
             "meal": "lunch",
             "category": "중식(한식반상)",
             "items": [
-              "돈육찹스테이크",
+              "나주곰탕&소면",
               "흑미밥",
-              "실곤약초무침",
-              "유부장국",
-              "배추김치",
-              "그린샐러드&드레싱"
+              "오징어김치전",
+              "세발나물생채",
+              "깍두기"
             ],
             "price": null
           },
@@ -242,12 +161,110 @@
             "meal": "lunch",
             "category": "중식(일품반상)",
             "items": [
-              "아비꼬카레우동",
-              "&통새우튀김",
-              "연근유자청무침",
-              "유부장국",
-              "배추김치",
-              "그린샐러드&드레싱"
+              "치킨마크니커리",
+              "&통등심돈까스",
+              "흑미밥",
+              "팽이장국",
+              "세발나물생채",
+              "배추김치"
+            ],
+            "price": null
+          }
+        ],
+        "wed": [
+          {
+            "meal": "breakfast",
+            "category": "천원의아침",
+            "items": [
+              "닭고기영양솥밥",
+              "&양념장",
+              "아욱된장국",
+              "계란후라이",
+              "일회용김",
+              "배추김치"
+            ],
+            "price": null
+          },
+          {
+            "meal": "breakfast",
+            "category": "천원의아침(테이크아웃)",
+            "items": [
+              "청양소불고기밥버거",
+              "아몬드우유",
+              "찹쌀떡",
+              "구운계란"
+            ],
+            "price": null
+          },
+          {
+            "meal": "lunch",
+            "category": "중식(한식반상)",
+            "items": [
+              "눈꽃치즈제육볶음",
+              "흑미밥",
+              "계란말이",
+              "맑은순두부국",
+              "배추김치"
+            ],
+            "price": null
+          },
+          {
+            "meal": "lunch",
+            "category": "중식(일품반상)",
+            "items": [
+              "깐풍치킨",
+              "김가루후리카케밥",
+              "크림치즈볼",
+              "맑은순두부국",
+              "배추김치"
+            ],
+            "price": null
+          }
+        ],
+        "thu": [
+          {
+            "meal": "breakfast",
+            "category": "천원의아침",
+            "items": [
+              "통유부어묵우동",
+              "흑미밥",
+              "미니핫도그&머스타드",
+              "배추김치"
+            ],
+            "price": null
+          },
+          {
+            "meal": "breakfast",
+            "category": "천원의아침(테이크아웃)",
+            "items": [
+              "모짜렐라피자밥버거",
+              "애사비소다(타트체리)",
+              "바나나",
+              "구운계란"
+            ],
+            "price": null
+          },
+          {
+            "meal": "lunch",
+            "category": "중식(한식반상)",
+            "items": [
+              "부대찌개",
+              "흑미밥",
+              "마늘떡갈비",
+              "오이부추무침",
+              "깍두기"
+            ],
+            "price": null
+          },
+          {
+            "meal": "lunch",
+            "category": "중식(일품반상)",
+            "items": [
+              "로제마라샹궈",
+              "계란야채볶음밥",
+              "자만두튀김",
+              "우동장국",
+              "단무지"
             ],
             "price": null
           }
@@ -257,10 +274,10 @@
             "meal": "breakfast",
             "category": "천원의아침",
             "items": [
-              "김치손수제비",
-              "흑미밥",
-              "볼어묵피망볶음",
-              "무말랭이무침"
+              "날치알밥",
+              "미소장국",
+              "감자고로케&케찹",
+              "배추김치"
             ],
             "price": null
           },
@@ -268,9 +285,9 @@
             "meal": "breakfast",
             "category": "천원의아침(테이크아웃)",
             "items": [
-              "매콤제육밥버거",
+              "치즈불닭밥버거",
               "에너지바",
-              "덴마크요구르트(딸기)",
+              "덴마크딸기우유",
               "구운계란"
             ],
             "price": null
@@ -279,12 +296,11 @@
             "meal": "lunch",
             "category": "중식(한식반상)",
             "items": [
-              "마늘보쌈",
-              "흑미밥",
-              "냉이된장국",
-              "비빔메밀막국수",
-              "보쌈무김치",
-              "그린샐러드&드레싱"
+              "포르치니크림리조또",
+              "&닭다리살스테이크",
+              "유부장국",
+              "루꼴라또띠아피자",
+              "피클&할라피뇨"
             ],
             "price": null
           }
@@ -326,8 +342,8 @@
             "category": "조식",
             "items": [
               "[학생식당] 1,000₩",
-              "A 참치마요컵밥 두유or생수 삶은계란",
-              "B 미트볼카레라이스 유부장국 하루견과 쌀밥 배추김치"
+              "A 햄김치컵밥 두유or생수 삶은계란",
+              "B 닭곰탕 새우동그랑땡조림 쌀밥 배추김치"
             ],
             "price": null
           },
@@ -336,11 +352,11 @@
             "category": "중식",
             "items": [
               "[학생식당] 6,500₩",
-              "로제스파게티 치킨가스 오렌지에이드 오이피클 단무지 배추김치 양배추샐러드",
-              "(사이드메뉴: 멘보샤)",
+              "돈가스카레덮밥 고구마고로케 유부장국 단무지 배추김치 양배추샐러드",
+              "(사이드메뉴: 허니버터닭강정)",
               "[교직원식당] 7,500₩",
-              "우삼겹된장찌개 꽈리고추계란장조림 고사리나물 도토리묵무침 흑미밥 깍두기 양배추샐러드 누룽지죽 매실차",
-              "(사이드메뉴: 멘보샤)"
+              "건탁&진우의 순두부찌개 생선가스&타르타르 채소잡채 고춧잎무침 흑미밥 깍두기 양배추샐러드 누룽지죽 매실차",
+              "(사이드메뉴: 허니버터닭강정)"
             ],
             "price": null
           },
@@ -349,7 +365,7 @@
             "category": "석식",
             "items": [
               "[교직원식당] 7,500₩",
-              "고추잡채덮밥 깐풍볼강정 계란팟국 꽃빵 중국식오이무침 누룽지죽 깍두기 양배추샐러드"
+              "아린이의 돼지김치찜 해물파전 우엉조림 치커리유자청무침 흑미밥 누룽지죽 깍두기 양배추샐러드"
             ],
             "price": null
           }
@@ -360,8 +376,8 @@
             "category": "조식",
             "items": [
               "[학생식당] 1,000₩",
-              "A떡갈비컵밥 두유or생수 삶은계란",
-              "B순두부백탕 소고기장조림 쌀밥 배추김치"
+              "A치밥 두유or생수 삶은계란",
+              "B참치김치찌개 계란말이 쌀밥 배추김치"
             ],
             "price": null
           },
@@ -370,11 +386,11 @@
             "category": "중식",
             "items": [
               "[학생식당] 6,500₩",
-              "돼지고기콩나물덮밥 씨앗꿀호떡 미역국 단무지 배추김치 양배추샐러드",
-              "(사이드메뉴: 멘보샤)",
+              "소시지오므라이스 시즈닝감자튀김 우동국 오이피클 배추김치 양배추샐러드",
+              "(사이드메뉴: 허니버터닭강정)",
               "[교직원식당] 7,500₩",
-              "훈제오리&부추무침 미역국 감자조림 들깨무나물 흑미밥 배추김치 양배추샐러드 팥죽 석류차",
-              "(사이드메뉴: 멘보샤)"
+              "제주식해장국 코다리강정 감자채볶음 미역초무침 흑미밥 배추김치 양배추샐러드 채소죽 석류차",
+              "(사이드메뉴: 허니버터닭강정)"
             ],
             "price": null
           },
@@ -383,7 +399,7 @@
             "category": "석식",
             "items": [
               "[교직원식당] 7,500₩",
-              "베이컨마늘볶음밥&계란후라이 오징어가스&칠리소스 두부장국 푸실리샐러드 마늘종무침 누룽지죽 배추김치 양배추샐러드"
+              "김동욱의 마파두부덮밥 탕수육 계란팟국 해파리냉채 새우칩 누룽지죽 배추김치 양배추샐러드"
             ],
             "price": null
           }
@@ -394,8 +410,8 @@
             "category": "조식",
             "items": [
               "[학생식당] 1,000₩",
-              "A돼지고기김치컵밥 두유or생수 삶은계란",
-              "B 들깨수제비 육전 쌀밥 배추김치"
+              "A제육컵밥 두유or생수 삶은계란",
+              "B 오징어찌개 메추리알조림 쌀밥 배추김치"
             ],
             "price": null
           },
@@ -404,11 +420,11 @@
             "category": "중식",
             "items": [
               "[학생식당] 6,500₩",
-              "일식우삼겹덮밥 김말이강정 유부장국 단무지 배추김치 양배추샐러드",
-              "(사이드메뉴:멘보샤)",
+              "월드셰프-톰카까이 사모사 쌀밥 단무지 배추김치 양배추샐러드",
+              "(사이드메뉴:허니버터닭강정)",
               "[교직원식당] 7,500₩",
-              "돈가스김치나베 오꼬노미야끼 오이생채 산고추절임 흑미밥 깍두기 양배추샐러드 누룽지죽 매실차",
-              "(사이드메뉴: 멘보샤 )"
+              "돌솥비빔밥 떡갈비조림 아욱된장국 청포묵김가루무침 귤 양배추샐러드 누룽지죽 매실차",
+              "(사이드메뉴: 허니버터닭강정 )"
             ],
             "price": null
           },
@@ -417,7 +433,7 @@
             "category": "석식",
             "items": [
               "[교직원식당] 7,500₩",
-              "사골우거지탕 두부조림 햄채소볶음 돌나물&초장 흑미밥 누룽지죽 깍두기 양배추샐러드"
+              "닭개장 새우가스&타르타르 엄지새송이버섯볶음 브로콜리&초고추장 흑미밥 누룽지죽 깍두기 양배추샐러드"
             ],
             "price": null
           }
@@ -428,8 +444,8 @@
             "category": "조식",
             "items": [
               "[학생식당] 1,000₩",
-              "A치킨마요컵밥 두유or생수 삶은계란",
-              "B영양닭죽 오징어젓갈무침 연근조림 배추김치"
+              "A불고기컵밥 두유or생수 삶은계란",
+              "B황태김치해장국 비엔나소시지볶음 쌀밥 배추김치"
             ],
             "price": null
           },
@@ -438,11 +454,11 @@
             "category": "중식",
             "items": [
               "[학생식당] 6,500₩",
-              "고깃집볶음밥&계란후라이 콘오징어핫바 뭇국 단무지 배추김치 양배추샐러드",
-              "(사이드메뉴: 멘보샤)",
+              "풀드포크부리또볼 나쵸칩 사과에이드 단무지 배추김치 양배추샐러드",
+              "(사이드메뉴: 허니버터닭강정)",
               "[교직원식당] 7,500₩",
-              "부대찌개 계란찜 건파래볶음 숙주나물 흑미밥 깍두기 양배추샐러드 흑임자죽 매실차",
-              "(사이드메뉴: 멘보샤)"
+              "안동찜닭 수수부꾸미 꽈리고추멸치볶음 상추겉절이 흑미밥 깍두기 양배추샐러드 참깨죽 매실차",
+              "(사이드메뉴: 허니버터닭강정)"
             ],
             "price": null
           },
@@ -451,7 +467,7 @@
             "category": "석식",
             "items": [
               "[교직원식당] 7,500₩",
-              "왕만두전골 김치전 실곤약채소무침 오이지무침 찰흑미밥 누룽지죽 배추김치 양배추샐러드"
+              "돼지고기고추장찌개 햄구이 환어묵볶음 유채나물 흑미밥 누룽지죽 배추김치 양배추샐러드"
             ],
             "price": null
           }
@@ -462,8 +478,8 @@
             "category": "조식",
             "items": [
               "[학생식당] 1,000₩",
-              "A장조림컵밥 두유or생수 삶은계란",
-              "B소고기미역국 피자오믈렛 쌀밥 배추김치"
+              "A옛날도시락컵밥 두유or생수 삶은계란",
+              "B사골떡만둣국 무말랭이무침 쌀밥 배추김치"
             ],
             "price": null
           },
@@ -472,11 +488,11 @@
             "category": "중식",
             "items": [
               "[학생식당] 6,500₩",
-              "튀김어묵우동 새우튀김 유부초밥 단무지 배추김치 양배추샐러드",
-              "(사이드메뉴:멘보샤)",
+              "우삼겹짬뽕 부추창펀 쌀밥 단무지 배추김치 양배추샐러드",
+              "(사이드메뉴:허니버터닭강정)",
               "[교직원식당] 7,500₩",
-              "해물누룽지탕 군만두 맛살브로콜리볶음 봄동겉절이 흑미밥 깍두기 양배추샐러드 누룽지죽 매실차",
-              "(사이드메뉴:멘보샤)"
+              "재용이의설렁탕 오징어초무침 건새우마늘종볶음 고추지무침 흑미밥 깍두기 양배추샐러드 누룽지죽 매실차",
+              "(사이드메뉴:허니버터닭강정)"
             ],
             "price": null
           },
@@ -485,7 +501,7 @@
             "category": "석식",
             "items": [
               "[교직원식당] 7,500₩",
-              "기선주의제육볶음 해물완자전 미역줄기볶음 참나물겉절이 찰흑미밥 누룽지죽 깍두기 양배추샐러드"
+              "닭갈비볶음밥&계란후라이 야채튀김 두부장국 단호박샐러드 떠먹는요구르트 누룽지죽 깍두기 양배추샐러드"
             ],
             "price": null
           }
@@ -535,10 +551,10 @@
             "meal": "lunch",
             "category": "중식",
             "items": [
-              "비지찌개",
+              "햄김치찌개",
               "쌀밥",
-              "고기경단조림",
-              "버섯볶음",
+              "새우동그랑땡",
+              "숙주나물",
               "깍두기",
               "그린샐러드*딸기드레싱",
               "매실차"
@@ -549,10 +565,10 @@
             "meal": "dinner",
             "category": "석식",
             "items": [
-              "고추참치덮밥",
-              "우동국",
-              "핫도그*케찹",
-              "간장무말랭이",
+              "모둠가스",
+              "후리가케양념밥",
+              "다시마뭇국",
+              "푸실리샐러드",
               "맛김치",
               "그린샐러드*딸기드레싱"
             ],
@@ -564,7 +580,7 @@
             "meal": "breakfast",
             "category": "조식",
             "items": [
-              "떡갈비 컵밥 세트",
+              "참치김치 컵밥 세트",
               "or 간장버터 주먹밥 세트"
             ],
             "price": 1000
@@ -573,10 +589,10 @@
             "meal": "lunch",
             "category": "중식",
             "items": [
-              "대패삼겹숙주 덮밥",
-              "미역장국",
-              "모듬고로케",
-              "단무지",
+              "뚝배기제육볶음",
+              "쌀밥",
+              "연두부찜*양념장",
+              "무말랭이무침",
               "맛김치",
               "그린샐러드*오리엔탈드레싱",
               "오미자차"
@@ -587,10 +603,10 @@
             "meal": "dinner",
             "category": "석식",
             "items": [
-              "뚝배기김치우동",
+              "우삼겹된장찌개",
               "쌀밥",
-              "갈비만두찜",
-              "오복지무침",
+              "김치전",
+              "고춧잎무침",
               "깍두기",
               "그린샐러드*오리엔탈드레싱"
             ],
@@ -602,8 +618,8 @@
             "meal": "breakfast",
             "category": "조식",
             "items": [
-              "참치마요 컵밥 세트",
-              "or 묵은지 삼겹 주먹밥 세트"
+              "햄마요 컵밥 세트",
+              "or 소불고기 주먹밥 세트"
             ],
             "price": 1000
           },
@@ -611,12 +627,12 @@
             "meal": "lunch",
             "category": "중식",
             "items": [
-              "치즈돈가스&새우튀김",
-              "우동국,쌀밥",
-              "토마토스파게티",
-              "피클",
+              "소고기쌀국수",
+              "태국식볶음밥",
+              "춘권&사모사",
+              "단무지",
               "맛김치",
-              "파인애플샐러드*오렌지드레싱",
+              "블루베리샐러드*오렌지드레싱",
               "아이스티"
             ],
             "price": 8000
@@ -625,10 +641,10 @@
             "meal": "dinner",
             "category": "석식",
             "items": [
-              "순두부찌개",
+              "콩나물짬뽕탕",
               "쌀밥",
-              "치킨너겟*머스타드",
-              "고춧잎무침",
+              "갈비만두튀김",
+              "무짠지채무침",
               "맛김치",
               "그린샐러드*오렌지드레싱"
             ],
@@ -640,8 +656,8 @@
             "meal": "breakfast",
             "category": "조식",
             "items": [
-              "닭갈비 컵밥 세트",
-              "or 소불고기 주먹밥 세트"
+              "돈육불고기 컵밥 세트",
+              "or 참치마요 주먹밥 세트"
             ],
             "price": 1000
           },
@@ -649,10 +665,10 @@
             "meal": "lunch",
             "category": "중식",
             "items": [
-              "육개장",
+              "순두부찌개",
               "쌀밥",
-              "동그랑땡*케찹",
-              "사각어묵볶음",
+              "햄구이*케찹",
+              "멸치볶음",
               "깍두기",
               "그린샐러드*오리엔탈드레싱",
               "보리차"
@@ -663,9 +679,9 @@
             "meal": "dinner",
             "category": "석식",
             "items": [
-              "감자탕집볶음밥",
-              "콩나물국",
-              "새우가스*타르소스",
+              "눈꽃치즈닭갈비덮밥",
+              "우동국",
+              "양파링튀김",
               "고들빼기무침",
               "맛김치",
               "그린샐러드*오리엔탈드레싱"
@@ -678,8 +694,8 @@
             "meal": "breakfast",
             "category": "조식",
             "items": [
-              "돈가스 컵밥 세트",
-              "or 참치마요 주먹밥 세트"
+              "장조림 컵밥 세트",
+              "or 묵은지 삼겹 주먹밥 세트"
             ],
             "price": 1000
           },
@@ -687,13 +703,13 @@
             "meal": "lunch",
             "category": "중식",
             "items": [
-              "마파두부덮밥",
-              "계란국",
-              "군만두&꽃빵튀김",
-              "단무지",
+              "참치채소비빔밥",
+              "미역국",
+              "너비아니",
+              "오그락지무침",
               "맛김치",
               "그린샐러드*오렌지드레싱",
-              "자스민차"
+              "둥굴레차"
             ],
             "price": 6000
           },
@@ -701,10 +717,10 @@
             "meal": "dinner",
             "category": "석식",
             "items": [
-              "햄마요덮밥",
-              "미소장국",
-              "매운꼬치어묵조림",
-              "무짠치채무침",
+              "베이컨갈릭볶음밥",
+              "유부장국",
+              "치킨텐더*머스타드",
+              "간장무말랭이",
               "맛김치",
               "그린샐러드*오렌지드레싱"
             ],
@@ -743,8 +759,7 @@
             "meal": "lunch",
             "category": "중식",
             "items": [
-              "함박스테이크*데미소스 팽이장국 양송이로제스파게티 콘치즈구이 쌀밥 배추김치 깍두기 마카로니과자 그린샐러드 아이스티",
-              "Hamburger Steak*Demi-Glace Sauce Enoki Mushroom Soup Mushroom Rosé Spaghetti Baked Corn Cheese Steamed Rice Kimchi Kkakdugi Macaroni Snack Green Salad Iced Tea"
+              "불맛고기중화덮밥 계란양파국 유자마요탕수육 양장피냉채 산고추지양파절임 배추김치 깍두기 새우칩 그린샐러드 아이스티"
             ],
             "price": null
           },
@@ -752,8 +767,7 @@
             "meal": "lunch",
             "category": "중식B",
             "items": [
-              "차돌순두부찌개 메추리알곤약조림 감자채볶음 비타민겉절이 흑미밥 배추김치/깍두기 마카로니과 그린샐러드 아이스티",
-              "Beef Brisket Soft Tofu Stew Braised Quail Eggs and Konjac Stir-Fried Shredded Potatoes Fresh Vitamin Vegetable Salad Black Rice Kimchi/kkakdugi Macaroni Snack Green Salad Iced Tea"
+              "나주곰탕 떡갈비야채조림 감자채볶음 얼갈이겉절이 흑미밥 배추김치 깍두기 새우칩 그린샐러드 아이스티"
             ],
             "price": null
           },
@@ -761,8 +775,7 @@
             "meal": "dinner",
             "category": "석식",
             "items": [
-              "고기짬뽕덮밥 계란파국 땅콩맛동산깐풍기 가지야채볶음 요구르트 포기김치 깍두기 그린샐러드",
-              "Pork Jjamppong Rice Bowl Egg and Green Onion Soup Sweet and Spicy Crispy Chicken with Peanuts Stir-Fried Eggplant and Vegetables Yogurt Kimchi kkakdugi Green Salad"
+              "꼬치어묵우동 가쓰오부시타코야끼 팽이버섯야채볶음 초생강&락교 쌀밥 포기김치 깍두기 그린샐러드"
             ],
             "price": null
           }
@@ -772,8 +785,7 @@
             "meal": "lunch",
             "category": "중식",
             "items": [
-              "고기김치볶음밥 미역국 볼카츠*소스 짜파구리누들떡볶이 깍둑단무지 배추김치 깍두기 건빵튀김 그린샐러드 오미자차",
-              "Pork and Kimchi Fried Rice Seaweed Soup Crispy Pork Cutlet*Sauce Jjapaguri Rice Cake Tteokbokki Diced Pickled Radish Kimchi kkakdugi Fried Bread Snack Green Salad Omija Tea"
+              "매콤투움바파스타 멘츠까스*소스 콩나물국 그래놀라메쉬드포테이토 쌀밥 배추김치 깍두기 건빵튀김 그린샐러드 오미자차"
             ],
             "price": null
           },
@@ -781,8 +793,7 @@
             "meal": "lunch",
             "category": "중식B",
             "items": [
-              "직화고추장불고기 미역국 온두부찜*양념장 새콤오이무침 흑미밥 배추김치 깍두기 건빵튀김 그린샐러드 오미자차",
-              "Grilled Pork Bulgogi with Spicy Gochujang Sauce Seaweed Soup Braised Tofu in Soy Sauce Sweet and Sour Cucumber Salad Black Rice Kimchi kkakdugi Fried Bread Snack Green Salad Omija Tea"
+              "봉추찜닭 영양잡채 콩나물국 청경채적채무침 흑미밥 배추김치 깍두기 건빵튀김 그린샐러드 오미자차"
             ],
             "price": null
           },
@@ -790,8 +801,7 @@
             "meal": "dinner",
             "category": "석식",
             "items": [
-              "황태해장국 매콤해물완자볶음 돈채양배추볶음 알마늘양파볶음 쌀밥 포기김치 깍두기 바나나칩",
-              "Dried Pollack Hangover Soup Stir-Fried Spicy Seafood Balls Stir-Fried Pork with Cabbage Stir-Fried Garlic Cloves and Onions Steamed Rice Kimchi kkakdugi Banana Chips"
+              "코다리무조림 연두부*양념장 시금치된장국 실곤약야채무침 쌀밥 배추김치 깍두기 그린샐러드"
             ],
             "price": null
           }
@@ -801,8 +811,7 @@
             "meal": "lunch",
             "category": "중식",
             "items": [
-              "하이라이스 유부우동국 고추마요탕수육 그린빈스맛살볶음 오복지무침 배추김치 깍두기 나박김치 그린샐러드 수정과",
-              "Japanese-Style Hayashi Rice Fried Tofu Udon Soup Sweet and Spicy Crispy Pork with Chili Mayo Stir-Fried Green Beans and Imitation Crab Pickled Vegetables Kimchi kkakdugi nabakgimchi Green Salad Cinnamon Punch"
+              "장조림버터볶음밥 바베큐미트볼볶음 근대고추장국 국물떡볶이 깍둑단무지무침 배추김치 깍두기 나박김치 그린샐러드 수정과"
             ],
             "price": null
           },
@@ -810,8 +819,7 @@
             "meal": "lunch",
             "category": "중식B",
             "items": [
-              "돼지국밥 비엔나야채볶음 볼어묵야채조림 부추적채겉절이 흑미밥 배추김치 깍두기 나박김치 그린샐러드 수정과",
-              "Korean Pork Rice Soup Stir-Fried Vienna Sausages and Vegetables Braised Fish Cakes and Vegetables Fresh Chive and Red Leaf Lettuce Salad Black Rice Kimchi kkakdugi nabakgimchi Green Salad Cinnamon Punch"
+              "부대찌개 야채계란찜 느타리버섯볶음 비타민생채 흑미밥 배추김치 깍두기 나박김치 그린샐러드 수정과"
             ],
             "price": null
           },
@@ -819,8 +827,7 @@
             "meal": "dinner",
             "category": "석식",
             "items": [
-              "돈사태양념찜 얼갈이맑은국 미니카츠*소스 쥬키니호박볶음 쌀밥 포기김치 깍두기 그린샐러드",
-              "Braised Pork Shank in Seasoned Sauce Clear Korean Cabbage Soup Mini Pork Cutlet*Sauce Stir-Fried Zucchini Steamed Rice Kimchi kkakdugi Green Salad"
+              "버섯제육불고기 땅콩고구마맛탕 얼갈이맑은국 상추쌈*쌈장 쌀밥 포기김치 깍두기 그린샐러드"
             ],
             "price": null
           }
@@ -830,8 +837,7 @@
             "meal": "lunch",
             "category": "중식",
             "items": [
-              "소고기톳밥*양념장 건새우무국 고기산적조림 연두부 고추양파무침 배추김치 깍두기 누룽지튀김 그린샐러드 보리차",
-              "Korean Beef and Seaweed Rice*Soy Sauce Dressing Dried Shrimp and Radish Soup Braised Korean Meat Patties Soft Tofu Spicy Chili and Onion Salad Kimchi kkakdugi Fried Crispy Rice Snack Green Salad Barley Tea"
+              "고구마치즈돈까스 매콤야끼우동 두부호박국 알마늘브로컬리볶음 쌀밥 배추김치 깍두기 마카로니과자 그린샐러드 보리차"
             ],
             "price": null
           },
@@ -839,8 +845,7 @@
             "meal": "lunch",
             "category": "중식B",
             "items": [
-              "경양식왕돈까스 건새우무국 쫄면야채무침 수제야채피클 쌀밥 배추김치 누룽지튀김 그린샐러드 보리차",
-              "Korean-Style Jumbo Pork Cutlet Dried Shrimp and Radish Soup Spicy Chewy Noodles with Vegetables Homemade Pickled Vegetables Steamed Rice Kimchi Fried Crispy Rice Snack Green Salad Barley Tea"
+              "직화돈사태양념찜 제철무참치조림 두부호박국 오이부추무침 흑미밥 배추김치 깍두기 마카로니과자 그린샐러드 보리차"
             ],
             "price": null
           },
@@ -848,8 +853,7 @@
             "meal": "dinner",
             "category": "석식",
             "items": [
-              "깻잎닭갈비덮밥 근대된장국 핫도그*케찹 새송이버섯볶음 와사비쌈무 포기김치 깍두기 그린샐러드",
-              "Spicy Stir-Fried Chicken with Perilla Leaves Rice Bowl Soybean Paste Soup with Young Radish Greens Hot Dog*Ketchup Stir-Fried King Oyster Mushrooms Wasabi Pickled Radish Kimchi kkakdugi Green Salad"
+              "삼색소보로비빔밥 잡채말이어묵볶음 미역국 도토리묵야채무침 요구르트 포기김치 깍두기 그린샐러드"
             ],
             "price": null
           }
@@ -859,9 +863,7 @@
             "meal": "lunch",
             "category": "중식",
             "items": [
-              "소고기육개장 김치교자만두찜*양념장 청포묵무침 상추겉절이 쌀밥 배추김치 깍두기 무말랭이무침 그린샐러드 매실차",
-              "Korean Spicy Beef Soup Steamed Kimchi Dumplings*Soy Sauce Cheongpomuk (Mung Bean Jelly Salad)",
-              "Fresh Lettuce Salad Steamed Rice Kimchi kkakdugi Seasoned Dried Radish Strips Green Salad Plum Tea"
+              "순살감자탕 미니메밀전병*양념장 김가루들기름막국수 양파초절임 흑미밥 배추김치 깍두기 누룽지튀김 그린샐러드 매실차"
             ],
             "price": null
           },
@@ -869,8 +871,7 @@
             "meal": "dinner",
             "category": "석식",
             "items": [
-              "훈제오리볶음밥 콩나물국 뿌링클왕김말이튀김 부들떡고추장볶음 산고추지양파절임 포기김치 깍두기 그린샐러드",
-              "Smoked Duck Fried Rice Bean Sprout Soup Crispy Seaweed Rolls with Bburinkle Seasoning Stir-Fried Rice Cakes with Spicy Gochujang Sauce Pickled Green Chili and Onion Kimchi kkakdugi Green Salad"
+              "가츠동 스모크햄야채볶음 유부맑은국 뿌리채소곤약조림 오복지무침 포기김치 깍두기 그린샐러드"
             ],
             "price": null
           }
